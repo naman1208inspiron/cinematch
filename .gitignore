@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+artifacts/
+data/tmdb_5000_*.csv
+.idea/
+.vscode/
+.DS_Store
